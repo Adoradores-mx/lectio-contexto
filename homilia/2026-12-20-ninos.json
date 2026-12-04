@@ -1,0 +1,389 @@
+{
+ "tipo": "ninos",
+ "titulo": "Guion de homilía con niños",
+ "celebracion": "IV Domingo de Adviento · Ciclo B · Color morado",
+ "lecturas": "2 Samuel 7, 1-5. 8-12. 14. 16 · Salmo 88 · Romanos 16, 25-27 · Lucas 1, 26-38",
+ "fecha": "Domingo 20 de diciembre de 2026",
+ "destinatarios": "Niños menores de 12 años",
+ "duracion": "Unos 15 minutos, contando las respuestas de los niños y los gestos",
+ "idea_central": "Dios no quiere que le hagamos una casa de lujo: quiere vivir en nuestro corazón, como vivió en María, si le decimos que sí.",
+ "material": "Una casita (de cartón, de juguete o de bloques); un pesebre vacío o una cajita con paja; un corazón de papel que diga «SÍ»",
+ "consejo": "Si el nacimiento de la iglesia está cerca del ambón, reúne ahí a los niños. Lleva el corazón de papel escondido hasta el final de la cuarta parte.",
+ "partes": [
+  {
+   "titulo": "Apertura con la casita",
+   "tiempo": "0:00–1:30",
+   "bloques": [
+    {
+     "t": "indicacion",
+     "texto": "Levanta la casita para que todos la vean."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Buenos días, niños! Miren lo que traje hoy. ¿Qué es esto?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Una casa!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Una casa! Ahora imagínense una cosa: si ustedes pudieran construirle una casa a Dios, ¿cómo sería?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Grandota!», «¡De oro!», «¡Con muchos cuartos!». Celébralas todas."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Qué casas tan bonitas! Pues fíjense que en la Biblia hay un rey que quiso hacer exactamente eso: construirle una casa a Dios. Y Dios le contestó algo que lo dejó con la boca abierta. ¿Quieren saber qué le dijo?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Espera el «¡Sí!»."
+    }
+   ]
+  },
+  {
+   "titulo": "El rey David y su casa",
+   "tiempo": "1:30–3:30",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "Ese rey se llamaba David. ¿Lo conocen? Es el que, cuando era muchacho, cuidaba ovejas y venció al gigante Goliat, ¡con una honda y una piedrita!"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Haz el gesto de girar una honda."
+    },
+    {
+     "t": "texto",
+     "texto": "Cuando David creció, llegó a ser rey. Vivía en un palacio muy bonito, hecho de cedro, que es una madera finísima. Y un día pensó: yo vivo en un palacio, y el arca de Dios sigue guardada en una tienda de campaña. ¡Eso no está bien! Le voy a construir a Dios una casa."
+    },
+    {
+     "t": "texto",
+     "texto": "Fue a contárselo al profeta Natán, y Natán le dijo: «Anda y haz todo lo que te dicte el corazón». ¡Parecía una idea buenísima! Pero esa misma noche, Dios le habló a Natán."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Y saben qué le mandó decir Dios a David?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Pausa, con cara de sorpresa."
+    },
+    {
+     "t": "texto",
+     "texto": "Le mandó decir: «¿Piensas que vas a ser tú el que me construya una casa…?»."
+    },
+    {
+     "t": "texto",
+     "texto": "Y luego Dios le prometió algo increíble. Más o menos le dijo: no, David, no vas a ser tú. Yo te voy a construir una casa a ti. Pero no una casa de ladrillos: una familia. De tu familia va a nacer un rey que va a reinar para siempre."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Y quién creen que era ese rey que iba a nacer de la familia de David?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Jesús!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Jesús!"
+    }
+   ]
+  },
+  {
+   "titulo": "Un ángel en Nazaret",
+   "tiempo": "3:30–5:30",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "Pasaron muchísimos años, como mil años. Y en un pueblito muy pequeño, que se llamaba Nazaret, vivía una muchacha muy sencilla. ¿Cómo se llamaba?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡María!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡María! Estaba comprometida para casarse con José, que era de la familia del rey David."
+    },
+    {
+     "t": "texto",
+     "texto": "Un día, Dios le mandó un mensajero. ¿Quién fue?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Un ángel!», «¡Gabriel!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡El ángel Gabriel! Y el ángel le dijo: «Alégrate, llena de gracia, el Señor está contigo»."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Les suenan esas palabras? ¡Se parecen mucho a las del Ave María! Vamos a decir el principio todos juntos: Dios te salve, María, llena eres de gracia, el Señor es contigo."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Que lo digan contigo."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Muy bien! Cada vez que rezamos el Ave María, repetimos el saludo del ángel. Y «llena de gracia» quiere decir que María estaba llenita del amor de Dios, sin nada de pecado. Por eso el 8 de diciembre celebramos a la Inmaculada."
+    },
+    {
+     "t": "texto",
+     "texto": "María se quedó muy pensativa. ¡Imagínense, un ángel en su casa! Y el ángel le dijo: «No temas, María». Y le dio la gran noticia: iba a tener un bebé, y le pondría por nombre Jesús. Ese niño sería el Hijo de Dios, y su reino no se acabaría nunca."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Se dan cuenta? David quería hacerle a Dios una casa de madera. Pero Dios escogió otra casa. ¿Cuál?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Deja que piensen. Respuesta: «¡María!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡María! Dios no quiso vivir en un palacio. Quiso vivir en el vientre de una muchacha sencilla de un pueblito."
+    }
+   ]
+  },
+  {
+   "titulo": "El sí de María",
+   "tiempo": "5:30–8:00",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "Pero ¿saben qué es lo más bonito de esta historia? Que Dios no entró a la fuerza. El ángel esperó a que María contestara."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Toca en el ambón o en una puerta imaginaria: toc, toc, toc."
+    },
+    {
+     "t": "texto",
+     "texto": "Dios es así: no tumba la puerta. Toca y espera."
+    },
+    {
+     "t": "texto",
+     "texto": "María primero preguntó: «¿Cómo podrá ser esto…?». Y el ángel le explicó que el Espíritu Santo vendría sobre ella. Y le dio otra noticia: su parienta Isabel, que ya era viejita, también iba a tener un bebé. «Porque no hay nada imposible para Dios»."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Y saben quién era ese bebé de Isabel? ¡Juan el Bautista! El que señalaba a Jesús, ¿se acuerdan?"
+    },
+    {
+     "t": "texto",
+     "texto": "Entonces María dijo la frase más importante de su vida."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Habla despacio."
+    },
+    {
+     "t": "texto",
+     "texto": "«Yo soy la esclava del Señor; cúmplase en mí lo que me has dicho»."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Qué quiere decir «cúmplase»? Quiere decir: sí. Que se haga lo que Dios quiere."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Saca el corazón de papel que dice «SÍ» y muéstralo."
+    },
+    {
+     "t": "texto",
+     "texto": "El sí de María fue como abrirle la puerta a Dios. Y gracias a ese sí, Jesús vino a vivir con nosotros."
+    }
+   ]
+  },
+  {
+   "titulo": "Nuestro corazón, casa de Dios",
+   "tiempo": "8:00–10:30",
+   "bloques": [
+    {
+     "t": "indicacion",
+     "texto": "Este es el centro. Toma el pesebre vacío y habla más despacio, con voz suave."
+    },
+    {
+     "t": "texto",
+     "texto": "Miren este pesebre. ¿Qué le falta?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡El Niño Dios!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡El Niño Dios! Todavía está vacío. En muchas casas, al Niño Dios lo acuestan en el pesebre en Nochebuena. ¿En su casa también?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Deja que respondan."
+    },
+    {
+     "t": "texto",
+     "texto": "Pues Jesús no solo quiere nacer en el pesebre del nacimiento. Quiere nacer en otro lugar. ¿Dónde?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Señala tu corazón. Respuestas: «¡En nuestro corazón!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡En nuestro corazón! Desde que nos bautizaron, nuestro corazón es casa de Dios."
+    },
+    {
+     "t": "texto",
+     "texto": "Pero, igual que con María, Jesús no entra a la fuerza. Espera que le digamos que sí."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Y saben qué le gusta encontrar a Jesús en esa casa que es nuestro corazón? No juguetes caros ni cosas de lujo. Le gusta encontrar amor, perdón, alegría y ganas de ayudar."
+    },
+    {
+     "t": "texto",
+     "texto": "Y díganme: cuando va a llegar una visita muy importante a su casa, ¿qué hace su familia?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Limpiamos!», «¡Arreglamos todo!», «¡Hacemos comida!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Limpian la casa! Y el corazón se limpia pidiendo perdón. Si ya hiciste tu Primera Comunión, la mejor manera es confesarte antes de Navidad. Y todos podemos pedirle perdón a alguien: a un hermano, a un amigo, a mamá."
+    },
+    {
+     "t": "texto",
+     "texto": "Y también hay que hacer espacio. A veces tenemos el corazón tan lleno de cosas, de regalos, de juegos, de prisas, que ya no le queda lugarcito a Jesús. Hacerle espacio es, por ejemplo, apagar la tele un ratito para rezar en familia frente al nacimiento, o regalarle tiempo a un abuelito que está solo."
+    },
+    {
+     "t": "texto",
+     "texto": "Vamos a decirle que sí, como María. Pongan su mano en el corazón y repitan conmigo:"
+    },
+    {
+     "t": "frase",
+     "texto": "¡Sí, Jesús! ¡Ven a vivir en mi corazón!"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Que lo repitan dos veces, la segunda más fuerte."
+    },
+    {
+     "t": "texto",
+     "texto": "Y en un ratito, en la Comunión, Jesús va a venir de verdad a los que lo reciban. Los que todavía no hacen su Primera Comunión también pueden recibirlo en su corazón, diciéndole bajito: ¡ven, Jesús!"
+    }
+   ]
+  },
+  {
+   "titulo": "Una promesa que Dios cumple",
+   "tiempo": "10:30–12:00",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "En el salmo de hoy repetimos: «Proclamaré sin cesar la misericordia del Señor». ¿Saben por qué? Porque Dios le prometió a David un rey para siempre… ¡y cumplió! Tardó como mil años, pero cumplió. Dios siempre cumple sus promesas."
+    },
+    {
+     "t": "texto",
+     "texto": "Y fíjense qué clase de rey es Jesús. No tuvo un trono de oro. Nació en un pesebre, como este. Y cuando fue grande, su trono fue la cruz. Ahí nos mostró cuánto nos quiere: dando su vida por nosotros."
+    },
+    {
+     "t": "texto",
+     "texto": "Por eso no se nos olvida que Jesús es un rey distinto: un rey que sirve, que ama y que se queda con nosotros. Hasta se hizo chiquito para que no le tuviéramos miedo."
+    },
+    {
+     "t": "texto",
+     "texto": "Y ahora que estamos en las posadas, ¿se acuerdan de lo que cantamos? José y María tocan y tocan, y les dicen que no hay lugar. ¡Qué tristeza! Hasta que por fin alguien les abre y canta: ¡Entren, santos peregrinos!"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Si los niños se la saben, que la canten contigo."
+    },
+    {
+     "t": "texto",
+     "texto": "Nosotros no le vamos a decir que no a Jesús. Le vamos a abrir la puerta del corazón."
+    }
+   ]
+  },
+  {
+   "titulo": "La misión de la semana",
+   "tiempo": "12:00–13:45",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "Esta semana ya es Navidad. ¿Cuántos días faltan?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Ayúdales a contar: «¡Cinco!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Cinco días! Les dejo una misión para preparar la casa:"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Tono de tarea."
+    },
+    {
+     "t": "numerada",
+     "items": [
+      "<b>Prepara tu corazón:</b> pídele perdón a alguien con quien te portaste mal. Y si ya hiciste tu Primera Comunión, confiésate antes de Navidad.",
+      "<b>Prepara tu casa:</b> ayuda a arreglar el nacimiento, y en Nochebuena, antes de la cena, pide que en familia lean juntos este Evangelio del ángel y María."
+     ]
+    },
+    {
+     "t": "texto",
+     "texto": "Y una cosa más: cada noche de esta semana, antes de dormir, díganle bajito a Jesús: ven a mi corazón."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Aceptan la misión?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Espera el «¡Sí!»."
+    }
+   ]
+  },
+  {
+   "titulo": "Cierre con el corazón del sí",
+   "tiempo": "13:45–15:00",
+   "bloques": [
+    {
+     "t": "indicacion",
+     "texto": "Toma la casita y el corazón que dice «SÍ»."
+    },
+    {
+     "t": "texto",
+     "texto": "Al principio les pregunté cómo sería la casa que le construirían a Dios. Ya vimos que Dios no quiere una casa de oro. Quiere esto."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Muestra el corazón con el «SÍ»."
+    },
+    {
+     "t": "texto",
+     "texto": "Un corazón que le diga que sí."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Pon el corazón dentro del pesebre vacío o junto a la casita."
+    },
+    {
+     "t": "texto",
+     "texto": "Oremos. Jesús, gracias porque quieres vivir con nosotros. Como María, te decimos que sí. Limpia nuestro corazón, para que en esta Navidad encuentres en él una casa bonita, llena de amor. Amén."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Pide a los niños que regresen con sus papás y pasa al Credo."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,421 @@
+{
+ "tipo": "ninos",
+ "titulo": "Guion de homilía con niños",
+ "celebracion": "III Domingo de Adviento («Gaudete») · Ciclo B · Color rosa o morado",
+ "lecturas": "Isaías 61, 1-2. 10-11 · Lucas 1 (Magníficat) · 1 Tesalonicenses 5, 16-24 · Juan 1, 6-8. 19-28",
+ "fecha": "Domingo 13 de diciembre de 2026",
+ "destinatarios": "Niños menores de 12 años",
+ "duracion": "Unos 15 minutos, contando las respuestas de los niños y los gestos",
+ "idea_central": "Jesús ya está en medio de nosotros y por eso estamos alegres; como Juan, nosotros lo señalamos para que todos lo conozcan.",
+ "material": "Una linterna; un espejo pequeño; una flecha de cartulina que diga «JESÚS»; la corona de Adviento con tres velas encendidas",
+ "consejo": "Invita a los niños a sentarse adelante, cerca de la corona de Adviento. Ensaya antes el reflejo del espejo para saber hacia dónde apuntar la luz.",
+ "partes": [
+  {
+   "titulo": "Apertura con la corona de Adviento",
+   "tiempo": "0:00–1:30",
+   "bloques": [
+    {
+     "t": "indicacion",
+     "texto": "Señala la corona de Adviento."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Buenos días, niños! ¿Ya vieron la corona de Adviento? ¿Cuántas velas están encendidas hoy?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Tres!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Tres! Ya nada más falta una. ¿Y eso qué quiere decir?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Que ya viene la Navidad!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Que ya casi es Navidad! ¡Ya casi llega Jesús!"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Si la corona tiene una vela rosa, o si los ornamentos de hoy son de color rosa, señálalos."
+    },
+    {
+     "t": "texto",
+     "texto": "Y fíjense: este domingo, en muchas iglesias, se usa un color especial: el rosa. ¿Saben por qué? Porque este domingo se llama el domingo de la alegría. Tiene un nombre en latín, «Gaudete», que quiere decir «¡Alégrense!»."
+    },
+    {
+     "t": "texto",
+     "texto": "Ya estamos tan cerquita de Navidad que la Iglesia nos dice: ¡ya pueden empezar a estar contentos! Pero hoy vamos a descubrir cuál es el verdadero motivo de nuestra alegría. Y para eso traje unas cosas."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Muestra la linterna, el espejo y la flecha, sin explicar nada todavía. Déjalos a la vista."
+    }
+   ]
+  },
+  {
+   "titulo": "La historia de Juan",
+   "tiempo": "1:30–3:30",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "En el Evangelio de hoy aparece un hombre que se llamaba Juan. Ya lo conocen: es Juan el Bautista, el pariente de Jesús. Vivía en el desierto y bautizaba a la gente en el río Jordán. El domingo pasado escuchamos que usaba un vestido de pelo de camello y que comía saltamontes y miel silvestre. ¡Saltamontes! O sea… ¡chapulines!"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Pon cara de asco o de sorpresa, para que se rían."
+    },
+    {
+     "t": "texto",
+     "texto": "Juan era muy famoso. Mucha gente iba a escucharlo. Tan famoso era, que desde Jerusalén mandaron a unos sacerdotes a hacerle una pregunta. ¿Saben qué le preguntaron?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Haz una pausa, con cara de misterio."
+    },
+    {
+     "t": "texto",
+     "texto": "Le preguntaron: «¿Quién eres tú?»."
+    },
+    {
+     "t": "texto",
+     "texto": "A ver, ¿qué contestarían ustedes si alguien les pregunta: «¿Quién eres tú?»?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Deja que dos o tres digan su nombre: «¡Soy Sofía!», «¡Soy Mateo!». Celébralos."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Muy bien! Pues Juan contestó algo muy curioso. No empezó diciendo quién era. ¡Empezó diciendo quién no era! Les dijo: «Yo no soy el Mesías». O sea: yo no soy el salvador que ustedes están esperando."
+    },
+    {
+     "t": "texto",
+     "texto": "Le volvieron a preguntar: «¿Eres Elías?». Y contestó: «No lo soy». «¿Eres el profeta?». Y dijo: «No»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Qué respuestas tan cortitas! Parece que a Juan no le gustaba hablar de sí mismo. ¿Y saben por qué? Porque Juan no quería que lo miraran a él. Quería que miraran a otro."
+    },
+    {
+     "t": "texto",
+     "texto": "Y miren qué humilde era: dijo que él no era digno ni de desatarle las sandalias a Jesús. En ese tiempo, quitarle las sandalias a alguien era el trabajo del sirviente más sencillo de la casa. Y Juan, el famoso, decía: Jesús es tan grande que yo ni para eso soy digno."
+    }
+   ]
+  },
+  {
+   "titulo": "La linterna y el espejo",
+   "tiempo": "3:30–5:30",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "El Evangelio dice una cosa muy bonita de Juan: «Él no era la luz, sino testigo de la luz». ¿Qué querrá decir eso? Se los explico con esto."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Toma la linterna y enciéndela."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Qué es esto?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Una linterna!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Una linterna! La linterna tiene su propia luz: la prendo, y alumbra. Así es Jesús. Jesús es la luz. Él alumbra a todos, aunque esté muy oscuro."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Toma ahora el espejo con la otra mano."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Y esto?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Un espejo!»."
+    },
+    {
+     "t": "texto",
+     "texto": "Un espejo. Díganme: ¿el espejo tiene luz propia? Si lo dejo solito, en lo oscuro, ¿alumbra?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡No!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡No! Pero miren lo que pasa cuando la luz de la linterna llega al espejo."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Apunta la linterna al espejo y mueve el espejo para que el reflejo caiga cerca de los niños o en la pared."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Uy! ¡Ahora el espejo también alumbra! Pero no es su luz. Es la luz de la linterna, que el espejo manda hacia allá."
+    },
+    {
+     "t": "texto",
+     "texto": "Así era Juan: como un espejo. Él no era la luz. Pero recibía la luz de Jesús y la mandaba a los demás."
+    },
+    {
+     "t": "texto",
+     "texto": "Y ustedes también pueden ser espejos de Jesús. Cuando comparten su lonche, cuando perdonan a su hermano, cuando ayudan a su mamá sin que se lo pidan, están reflejando la luz de Jesús. ¡Y la gente se da cuenta!"
+    }
+   ]
+  },
+  {
+   "titulo": "Una voz que anuncia",
+   "tiempo": "5:30–7:30",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "Los sacerdotes seguían insistiendo: «Entonces dinos quién eres». Y por fin Juan contestó: «Yo soy la voz que grita en el desierto»."
+    },
+    {
+     "t": "texto",
+     "texto": "Una voz. A ver, vamos a probar nuestra voz. Pero bajito, ¿eh?, que estamos en Misa. Díganme, como en secreto: ¡ahí viene Jesús!"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Que lo digan en voz baja. Luego pídeles que lo digan un poquito más fuerte."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Muy bien! ¿Y para qué sirve la voz? Para decir algo. La voz lleva un mensaje. Y el mensaje de Juan era este: «Enderecen el camino del Señor». O sea: prepárense, que ya viene Jesús."
+    },
+    {
+     "t": "texto",
+     "texto": "Fíjense en algo: cuando yo hablo, mi voz se oye un ratito y luego se va. Lo que se queda en ustedes es el mensaje. Un santo muy sabio, san Agustín, decía que Juan es la voz que pasa, y que Jesús es la Palabra que se queda para siempre."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Y por qué dice que grita en el desierto? El desierto es un lugar donde no hay nadie, donde todo está seco y triste. Hoy también hay desiertos: un niño que está solito en el recreo, un abuelito al que nadie visita, una casa donde hay pleitos. Ahí hace falta una voz que diga: ¡Jesús te quiere, Jesús ya viene!"
+    }
+   ]
+  },
+  {
+   "titulo": "La flecha: Jesús está en medio",
+   "tiempo": "7:30–10:00",
+   "bloques": [
+    {
+     "t": "indicacion",
+     "texto": "Este es el centro. Toma la flecha de cartulina y habla más despacio."
+    },
+    {
+     "t": "texto",
+     "texto": "Y ahora viene lo más importante. Juan les dijo a esos sacerdotes una frase que es como esta flecha."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Levanta la flecha para que se vea la palabra «JESÚS»."
+    },
+    {
+     "t": "texto",
+     "texto": "Les dijo: «En medio de ustedes hay uno, al que ustedes no conocen»."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Se imaginan? ¡Jesús ya estaba ahí, en medio de ellos, y no se daban cuenta! Estaban tan ocupados haciéndole preguntas a Juan, que no veían a Jesús."
+    },
+    {
+     "t": "texto",
+     "texto": "A nosotros también nos pasa. Jesús está aquí, en medio de nosotros, y a veces no nos damos cuenta. A ver, ¿quién me ayuda? ¿Dónde está Jesús?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas posibles: «¡En el sagrario!», «¡En el cielo!», «¡En mi corazón!», «¡En el altar!». Recíbelas todas con alegría."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Todas son ciertas! Jesús está en el sagrario. Está en nuestro corazón. Está cuando nos juntamos a rezar. Y en un ratito, aquí en el altar, el pan y el vino se van a convertir en el Cuerpo y la Sangre de Jesús. ¡Jesús va a estar aquí, en medio de nosotros!"
+    },
+    {
+     "t": "texto",
+     "texto": "¿Y saben qué va a decir el sacerdote cuando levante la Hostia, antes de la Comunión? Va a decir: «Este es el Cordero de Dios». ¡Son las mismas palabras con las que Juan el Bautista señaló a Jesús! Así que hoy, cuando las escuchen, acuérdense de Juan y de esta flecha."
+    },
+    {
+     "t": "texto",
+     "texto": "Por eso estamos alegres. No solo porque vienen los regalos y las vacaciones, que también está bonito, sino porque <b>Jesús ya está con nosotros</b>."
+    },
+    {
+     "t": "texto",
+     "texto": "Vamos a decirlo todos juntos, señalando con el dedo hacia el altar. Repitan conmigo:"
+    },
+    {
+     "t": "frase",
+     "texto": "¡Jesús está aquí! ¡Por eso estoy alegre!"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Que lo repitan dos veces, señalando hacia el altar; la segunda vez, más fuerte."
+    }
+   ]
+  },
+  {
+   "titulo": "La alegría de María y de san Pablo",
+   "tiempo": "10:00–11:30",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "Hoy, en el salmo, no rezamos un salmo como siempre. Rezamos las palabras de la Virgen María. ¿Se acuerdan de lo que repetimos?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Ayúdales a recordarlo: «Mi espíritu se alegra en Dios, mi salvador»."
+    },
+    {
+     "t": "texto",
+     "texto": "María estaba feliz porque Jesús ya estaba con ella, en su vientre. ¡Muy pronto iba a nacer!"
+    },
+    {
+     "t": "texto",
+     "texto": "Y san Pablo, en la segunda lectura, nos dio tres consejos para estar alegres. Cuéntenlos con sus dedos."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Levanta un dedo por cada consejo."
+    },
+    {
+     "t": "texto",
+     "texto": "Dice san Pablo: «Vivan siempre alegres, oren sin cesar, den gracias en toda ocasión». Uno: alegres. Dos: rezando. Tres: dando gracias."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Rezar sin cesar quiere decir estar todo el día de rodillas?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡No!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡No! Quiere decir platicar con Jesús a cada rato: al despertar, antes de un examen, cuando tenemos miedo, al acostarnos. Basta con decirle: Jesús, aquí estoy. Jesús, te quiero. Jesús, gracias."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Y saben qué es lo contrario de dar gracias?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Deja que piensen. Si nadie responde, dilo tú."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Quejarse! «No me gusta la comida». «¿Por qué siempre yo?». «Ya me aburrí»."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Pon cara de fastidio, exagerando, para que se rían."
+    },
+    {
+     "t": "texto",
+     "texto": "Las quejas son como apagar la linterna. Y las gracias la vuelven a prender."
+    }
+   ]
+  },
+  {
+   "titulo": "La misión de la semana",
+   "tiempo": "11:30–13:30",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "Juan era un testigo. ¿Saben qué es un testigo? Es alguien que vio algo y lo cuenta. Ustedes conocen a Jesús, y le pueden contar a otros quién es Jesús."
+    },
+    {
+     "t": "texto",
+     "texto": "En estos días empiezan las posadas, ¿verdad? ¿Quién va a ir a una posada?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Que levanten la mano."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Cuántos! Pues les dejo una misión para esta semana:"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Tono de tarea."
+    },
+    {
+     "t": "numerada",
+     "items": [
+      "<b>Sé un espejo de Jesús en la posada o en la cena.</b> Ofrécete a bendecir la mesa, o cuéntale a alguien por qué celebramos la Navidad: ¡porque nace Jesús!",
+      "<b>Haz un día sin quejas.</b> Escoge un día y, cada vez que te den ganas de quejarte, cambia la queja por un «gracias»."
+     ]
+    },
+    {
+     "t": "texto",
+     "texto": "Y si no saben cómo bendecir la mesa, pueden decir así: Bendice, Señor, estos alimentos y a quienes los prepararon, y da pan a los que no tienen. Amén. ¡Así de sencillo!"
+    },
+    {
+     "t": "texto",
+     "texto": "¿Aceptan la misión?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Espera el «¡Sí!»."
+    }
+   ]
+  },
+  {
+   "titulo": "Cierre con la linterna y oración",
+   "tiempo": "13:30–15:00",
+   "bloques": [
+    {
+     "t": "indicacion",
+     "texto": "Toma otra vez la linterna encendida y el espejo."
+    },
+    {
+     "t": "texto",
+     "texto": "Al principio les enseñé estas cosas. Ahora ya saben qué quieren decir. ¿Quién es la linterna?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Jesús!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Y quién es el espejo?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Juan!», «¡Nosotros!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Juan, y también ustedes! Ustedes no son la luz, pero pueden llevar la luz de Jesús a todos."
+    },
+    {
+     "t": "texto",
+     "texto": "Ahora vamos a hacer un gesto. Pongan sus manos abiertas, así, como si recibieran la luz de Jesús."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Haz tú el gesto: manos abiertas hacia arriba. Luego gíralas hacia adelante, hacia la asamblea."
+    },
+    {
+     "t": "texto",
+     "texto": "Y ahora la mandamos a todos, como el espejo. Oremos."
+    },
+    {
+     "t": "texto",
+     "texto": "Jesús, tú eres la luz. Gracias porque estás en medio de nosotros. Haznos espejos de tu luz, para que en las posadas, en la escuela y en la casa todos sepan que ya vienes. Danos un corazón alegre y agradecido. Amén."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Pide a los niños que regresen con sus papás y pasa al Credo."
+    }
+   ]
+  }
+ ]
+}

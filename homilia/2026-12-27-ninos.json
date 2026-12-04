@@ -1,0 +1,381 @@
+{
+ "tipo": "ninos",
+ "titulo": "Guion de homilía con niños",
+ "celebracion": "La Sagrada Familia de Jesús, María y José (Fiesta) · Ciclo B · Color blanco",
+ "lecturas": "Génesis 15, 1-6; 21, 1-3 · Salmo 104 · Hebreos 11, 8. 11-12. 17-19 · Lucas 2, 22-40",
+ "fecha": "Domingo 27 de diciembre de 2026",
+ "destinatarios": "Niños menores de 12 años",
+ "duracion": "Unos 15 minutos, contando las respuestas de los niños y los gestos",
+ "idea_central": "La familia de Jesús puso a Dios en el centro, y en su casa de Nazaret Jesús fue creciendo; con Dios en el centro, nuestras familias también crecen en amor.",
+ "material": "Una cinta métrica; un portarretratos (vacío o con una foto familiar); la figura del Niño Dios del nacimiento",
+ "consejo": "Pide permiso a quien cuida el nacimiento antes de tomar la figura del Niño Dios, y devuélvela a su lugar al terminar.",
+ "partes": [
+  {
+   "titulo": "Apertura con la cinta de medir",
+   "tiempo": "0:00–1:30",
+   "bloques": [
+    {
+     "t": "indicacion",
+     "texto": "Muestra la cinta métrica."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Buenos días, niños! ¡Feliz Navidad! ¿Sabían que todavía estamos en Navidad? La Navidad no dura un solo día. Miren, ¿qué es esto?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Una cinta de medir!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Una cinta para medir! A ver, ¿quién creció este año?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Todos levantarán la mano. Celébralo."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Todos! ¿Y cómo saben que crecieron?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Ya no me queda la ropa!», «¡Me midieron en la pared!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Ya no les queda la ropa! En muchas casas, cada año, hacen una rayita en la pared para ver cuánto miden los hijos."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Si un niño se ofrece, mídelo rápido y di su estatura en voz alta."
+    },
+    {
+     "t": "texto",
+     "texto": "Pues hoy el Evangelio termina diciendo que Jesús, cuando era niño, también fue creciendo. ¡Jesús creció como ustedes! Vamos a ver cómo."
+    }
+   ]
+  },
+  {
+   "titulo": "La familia de Jesús va al templo",
+   "tiempo": "1:30–3:30",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "Hoy celebramos la fiesta de la Sagrada Familia. ¿Quiénes son la Sagrada Familia?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Jesús, María y José!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Jesús, María y José! Pero antes, en la primera lectura, escuchamos de otra familia: Abraham y Sara. Eran viejitos y no tenían hijos. Un día, Dios sacó a Abraham afuera de su casa y le dijo: «Mira el cielo y cuenta las estrellas, si puedes». ¿Ustedes han intentado contar las estrellas?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Son muchísimas!», «¡No se puede!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Son muchísimas! Así de grande iba a ser la familia de Abraham. Y Dios cumplió: les nació un hijo, Isaac. ¡Dios siempre cumple sus promesas!"
+    },
+    {
+     "t": "texto",
+     "texto": "Y ahora sí, la familia de Jesús. Cuando Jesús era un bebé de cuarenta días, María y José lo llevaron a Jerusalén, al templo, que era la casa de Dios. ¿Para qué? El Evangelio dice que lo llevaron «para presentarlo al Señor»."
+    },
+    {
+     "t": "texto",
+     "texto": "Presentarlo al Señor quiere decir decirle a Dios: este niño es tuyo; gracias por regalárnoslo."
+    },
+    {
+     "t": "texto",
+     "texto": "Y le llevaron un regalo a Dios: dos pajaritos, dos pichones. ¿Saben por qué pajaritos? Porque las familias que tenían dinero llevaban un corderito, y las familias pobres llevaban dos pajaritos."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Haz una pausa."
+    },
+    {
+     "t": "texto",
+     "texto": "¡La familia de Jesús era pobre! Pero le daba a Dios lo que tenía, con mucho amor."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Y saben qué? Por este Evangelio, en México, el 2 de febrero, día de la Candelaria, muchas familias visten al Niño Dios y lo llevan a la iglesia para presentarlo. ¡Y además hay tamales!"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Sonríe y deja que reaccionen."
+    }
+   ]
+  },
+  {
+   "titulo": "Simeón, el abuelito que esperaba",
+   "tiempo": "3:30–6:00",
+   "bloques": [
+    {
+     "t": "indicacion",
+     "texto": "Toma con cuidado la figura del Niño Dios y sostenla en brazos."
+    },
+    {
+     "t": "texto",
+     "texto": "En el templo había un señor muy viejito que se llamaba Simeón. Era muy bueno y amaba mucho a Dios. Y el Espíritu Santo le había prometido que no se iba a morir sin ver antes al Mesías, al salvador."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Cuánto tiempo creen que esperó?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas variadas: «¡Mucho!», «¡Cien años!». Sonríe."
+    },
+    {
+     "t": "texto",
+     "texto": "No sabemos cuántos años, pero ya era muy viejito y seguía esperando. ¡Qué paciencia!"
+    },
+    {
+     "t": "texto",
+     "texto": "Y ese día, el Espíritu Santo lo llevó al templo. Ahí vio a María y a José con el bebé, ¡y Simeón supo que era Él!"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Arrulla a la figura del Niño Dios."
+    },
+    {
+     "t": "texto",
+     "texto": "A ver, todos: pongan sus brazos como si cargaran a un bebé, así, con mucho cuidado."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Que todos hagan el gesto de arrullar."
+    },
+    {
+     "t": "texto",
+     "texto": "Simeón tomó al niño en sus brazos, así, y se puso tan feliz que empezó a bendecir a Dios. Dijo: «mis ojos han visto a tu Salvador». Y dijo que Jesús es «luz que alumbra a las naciones»: la luz para todos los pueblos del mundo."
+    },
+    {
+     "t": "texto",
+     "texto": "Las palabras de Simeón son tan bonitas que la Iglesia las reza todas las noches, antes de dormir."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Ustedes tienen abuelitos?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Que levanten la mano."
+    },
+    {
+     "t": "texto",
+     "texto": "Los abuelitos se parecen a Simeón: han esperado mucho y han rezado mucho por ustedes. Muchos de ustedes aprendieron a persignarse o a rezar el Padre Nuestro con su abuelita o con su abuelito, ¿verdad?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Deja que asientan."
+    }
+   ]
+  },
+  {
+   "titulo": "Ana, la abuelita que hablaba de Jesús",
+   "tiempo": "6:00–7:30",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "Y luego llegó otra persona: una señora que se llamaba Ana. ¿Saben cuántos años tenía? ¡Ochenta y cuatro!"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Abre mucho los ojos."
+    },
+    {
+     "t": "texto",
+     "texto": "Ana se había quedado viuda muy joven: solo vivió siete años casada. Pero no se amargó ni se quedó triste. Se acercó todavía más a Dios. Ana casi vivía en el templo. El Evangelio dice que «no se apartaba del templo ni de día ni de noche». Se la pasaba rezando."
+    },
+    {
+     "t": "texto",
+     "texto": "Y cuando vio al Niño Jesús, ¿saben qué hizo? Se puso a darle gracias a Dios y a hablar del niño a todos los que estaban esperando al salvador."
+    },
+    {
+     "t": "texto",
+     "texto": "Ana era una abuelita misionera. Los abuelitos nos enseñan a amar a Dios y nos cuentan quién es Jesús. ¡Por eso hay que quererlos tanto!"
+    }
+   ]
+  },
+  {
+   "titulo": "Dios en el centro de la familia",
+   "tiempo": "7:30–10:00",
+   "bloques": [
+    {
+     "t": "indicacion",
+     "texto": "Este es el centro. Habla más despacio. Muestra el portarretratos."
+    },
+    {
+     "t": "texto",
+     "texto": "Imagínense que en este portarretratos está la foto de su familia. ¿Quién sale en medio de la foto?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Mi mamá!», «¡Mi abuelita!», «¡Yo!»."
+    },
+    {
+     "t": "texto",
+     "texto": "Y en la familia de Jesús, ¿quién estaba en el centro?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Pon la figura del Niño Dios en medio del portarretratos. Respuestas: «¡Jesús!», «¡Dios!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Dios! María y José pusieron a Dios en el centro de su familia. Por eso fueron al templo. Por eso rezaban juntos. Por eso le hacían caso a Dios, aunque no siempre fuera fácil."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Y cómo se pone a Dios en el centro de una familia? Rezando juntos antes de comer. Viniendo juntos a Misa el domingo. Pidiéndonos perdón cuando nos peleamos. Ayudándonos unos a otros."
+    },
+    {
+     "t": "texto",
+     "texto": "Porque no siempre fue fácil. Simeón le dijo a María algo triste: «Y a ti, una espada te atravesará el alma». ¿Saben qué quería decir? Que un día María iba a sufrir mucho: cuando viera a Jesús en la cruz."
+    },
+    {
+     "t": "texto",
+     "texto": "La Sagrada Familia también tuvo problemas. Eran pobres. Y un rey malo, Herodes, quería hacerle daño al Niño. Entonces José se levantó de noche y se llevó a María y a Jesús muy lejos, a Egipto, para protegerlos. ¡José fue un papá muy valiente! Sufrieron mucho, pero siempre estuvieron unidos a Dios."
+    },
+    {
+     "t": "texto",
+     "texto": "En sus familias también hay días difíciles: pleitos entre hermanos, papás cansados, alguien enfermo, alguien que está lejos."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Pausa."
+    },
+    {
+     "t": "texto",
+     "texto": "Cuando Dios está en el centro, la familia aguanta y sale adelante. Vamos a decirlo todos juntos. Repitan conmigo:"
+    },
+    {
+     "t": "frase",
+     "texto": "¡En mi familia, Dios va en el centro!"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Que lo repitan dos veces, la segunda más fuerte."
+    }
+   ]
+  },
+  {
+   "titulo": "Jesús iba creciendo",
+   "tiempo": "10:00–11:30",
+   "bloques": [
+    {
+     "t": "indicacion",
+     "texto": "Toma otra vez la cinta métrica."
+    },
+    {
+     "t": "texto",
+     "texto": "Después, la familia regresó a su casa, en Nazaret. Y el Evangelio dice: «El niño iba creciendo y fortaleciéndose, se llenaba de sabiduría»."
+    },
+    {
+     "t": "texto",
+     "texto": "Jesús creció como ustedes: comiendo lo que le cocinaba su mamá, ayudando a José en su trabajo, jugando, aprendiendo a rezar."
+    },
+    {
+     "t": "texto",
+     "texto": "Pero fíjense: no solo creció de estatura. También se llenaba de sabiduría, y la gracia de Dios estaba con Él. Y eso no se mide con esta cinta. ¿Cómo se crece por dentro?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Rezando!», «¡Ayudando!», «¡Portándonos bien!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Rezando, ayudando, perdonando, compartiendo! Y eso se aprende en casa: en la mesa, en los quehaceres, en la oración de la noche."
+    },
+    {
+     "t": "texto",
+     "texto": "A ver, ¿quién ayuda en su casa? ¿Qué hacen?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Tiendo mi cama!», «¡Pongo la mesa!», «¡Le doy de comer al perro!». Celébralas."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Muy bien! Así crecía Jesús en Nazaret: ayudando y obedeciendo a María y a José. Así se crece por dentro."
+    },
+    {
+     "t": "texto",
+     "texto": "Y aquí, en la Misa, también crecemos por dentro, porque Jesús nos alimenta con su Palabra y con su Cuerpo."
+    }
+   ]
+  },
+  {
+   "titulo": "La misión de la semana",
+   "tiempo": "11:30–13:45",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "Les dejo una misión para esta semana, para hacer en familia:"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Tono de tarea."
+    },
+    {
+     "t": "numerada",
+     "items": [
+      "<b>Pide la bendición:</b> antes de dormir, pídele a tu papá o a tu mamá que te haga la señal de la cruz en la frente. ¡Y tú también hazles la cruz a ellos!",
+      "<b>Dales las gracias a tus abuelitos:</b> llámalos, visítalos o hazles un dibujo para decirles: gracias por enseñarme a querer a Dios. Y si tus abuelitos ya están en el cielo, reza por ellos."
+     ]
+    },
+    {
+     "t": "texto",
+     "texto": "¿Aceptan la misión?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Espera el «¡Sí!»."
+    }
+   ]
+  },
+  {
+   "titulo": "Cierre con oración por las familias",
+   "tiempo": "13:45–15:00",
+   "bloques": [
+    {
+     "t": "indicacion",
+     "texto": "Vuelve a poner la figura del Niño Dios en medio del portarretratos."
+    },
+    {
+     "t": "texto",
+     "texto": "Al principio les enseñé esta cinta y les pregunté quién había crecido. Ahora ya saben que lo más importante es crecer por dentro, con Jesús en el centro."
+    },
+    {
+     "t": "texto",
+     "texto": "Antes de rezar, vamos a bendecir a sus papás y a sus abuelitos que están allá en las bancas. Levanten su mano derecha hacia ellos, así."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Levanta tú también la mano hacia la asamblea, en gesto de bendición."
+    },
+    {
+     "t": "texto",
+     "texto": "Y ahora tómense de la mano con quien tengan al lado, para rezar por nuestras familias."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Espera a que se tomen de la mano."
+    },
+    {
+     "t": "texto",
+     "texto": "Oremos. Jesús, María y José, ustedes son la Sagrada Familia. Bendigan a nuestras familias. Que Dios esté siempre en el centro de nuestra casa. Ayúdennos a crecer como Jesús, en sabiduría y en amor, y a cuidar mucho a nuestros abuelitos. Amén."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Devuelve la figura del Niño Dios a su lugar. Pide a los niños que regresen con sus papás y pasa al Credo."
+    }
+   ]
+  }
+ ]
+}

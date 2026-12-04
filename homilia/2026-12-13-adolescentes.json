@@ -1,0 +1,292 @@
+{
+ "tipo": "adolescentes",
+ "titulo": "Guion de homilía con adolescentes",
+ "celebracion": "III Domingo de Adviento («Gaudete») · Ciclo B · Color rosa o morado",
+ "lecturas": "Isaías 61, 1-2. 10-11 · Lucas 1 (Magníficat) · 1 Tesalonicenses 5, 16-24 · Juan 1, 6-8. 19-28",
+ "fecha": "Domingo 13 de diciembre de 2026",
+ "destinatarios": "Adolescentes de 12 a 16 años",
+ "duracion": "Unas 1,600 palabras, unos 15 minutos a ritmo pausado",
+ "idea_central": "No tienes que ser el centro para que tu vida valga: Jesús ya está en medio de nosotros, y la alegría está en señalarlo, como Juan.",
+ "material": "Un celular (no hace falta mostrar nada en la pantalla); opcional: una bocina portátil",
+ "partes": [
+  {
+   "titulo": "Apertura: tu bio",
+   "tiempo": "0:00–2:00",
+   "bloques": [
+    {
+     "t": "indicacion",
+     "texto": "Saca el celular y míralo unos segundos, como quien revisa su perfil."
+    },
+    {
+     "t": "texto",
+     "texto": "Buenos días. Quiero empezar con una pregunta, y no tienen que contestarla en voz alta. Solo piénsenla."
+    },
+    {
+     "t": "texto",
+     "texto": "Si tuvieran que escribir su bio, esa línea que va debajo de la foto de perfil, y solo pudieran usar tres palabras, ¿qué pondrían?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Pausa de tres segundos."
+    },
+    {
+     "t": "texto",
+     "texto": "Es más difícil de lo que parece, ¿verdad? Algunos pondrían lo que les gusta: futbol, videojuegos, música. Otros pondrían algo chistoso, para que nadie sepa quiénes son de verdad. Y más de uno la escribiría, la borraría y la volvería a escribir diez veces."
+    },
+    {
+     "t": "texto",
+     "texto": "Pues hoy, en el Evangelio, le hacen esa misma pregunta a alguien. Le preguntan: «¿Quién eres tú?». Y su respuesta es de las más raras, y de las más libres, que se han dado en la historia."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Guarda el celular."
+    }
+   ]
+  },
+  {
+   "titulo": "El interrogatorio a Juan",
+   "tiempo": "2:00–4:00",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "El que responde es Juan el Bautista. En ese momento era famosísimo. La gente salía de las ciudades para escucharlo y para bautizarse con él en el Jordán. Si en ese tiempo hubiera habido redes sociales, Juan habría tenido millones de seguidores."
+    },
+    {
+     "t": "texto",
+     "texto": "Y eso que no era precisamente un influencer de moda. El domingo pasado escuchamos que usaba un vestido de pelo de camello y comía saltamontes y miel silvestre. La gente no lo buscaba por su imagen. Lo buscaba porque hablaba con verdad."
+    },
+    {
+     "t": "texto",
+     "texto": "Tan famoso era, que desde Jerusalén mandaron una comisión oficial, sacerdotes y levitas, a investigarlo. Era casi un interrogatorio. Y la primera pregunta fue esa: «¿Quién eres tú?»."
+    },
+    {
+     "t": "texto",
+     "texto": "La respuesta de Juan empieza con un no: «Yo no soy el Mesías»."
+    },
+    {
+     "t": "texto",
+     "texto": "Insisten: «¿Eres Elías?». Y él: «No lo soy». «¿Eres el profeta?». Y él: «No»."
+    },
+    {
+     "t": "texto",
+     "texto": "Para entender lo fuerte que es esto, hay que saber que en ese tiempo la gente esperaba que regresara el profeta Elías, y que llegara un profeta como Moisés. Le estaban ofreciendo a Juan los títulos más grandes de su época. Y él contesta: no, no y no."
+    },
+    {
+     "t": "texto",
+     "texto": "Imagínense que a ustedes les ofrecen ser lo máximo de la escuela, el influencer del momento, al que todos quieren copiar, con solo decir: «sí, soy yo». Juan tenía esa oportunidad en la mano. Y la dejó ir."
+    }
+   ]
+  },
+  {
+   "titulo": "La libertad de decir «no soy yo»",
+   "tiempo": "4:00–6:00",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "Fíjense en algo: Juan no tenía que fingir. No necesitaba ser el centro. Y eso tiene un nombre: libertad."
+    },
+    {
+     "t": "texto",
+     "texto": "Nosotros vivimos con mucha presión por ser alguien. Por tener la foto perfecta, la ropa adecuada, la respuesta ingeniosa en el chat del grupo. Por que nos vean. Y cuando nadie nos ve, sentimos que no valemos."
+    },
+    {
+     "t": "texto",
+     "texto": "Mucho del cansancio y de la ansiedad que sentimos viene justo de ahí: de tener que sostener una imagen todo el tiempo."
+    },
+    {
+     "t": "texto",
+     "texto": "Juan nos enseña otra manera de vivir: yo no soy el Mesías. No tengo que salvar a todos. No tengo que ser perfecto. No tengo que ser el centro. ¡Qué descanso!, ¿no?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Pausa."
+    },
+    {
+     "t": "texto",
+     "texto": "Pero ojo: Juan no se queda en el no. No es alguien sin identidad. Cuando por fin le dicen «Entonces dinos quién eres», responde: «Yo soy la voz que grita en el desierto»."
+    }
+   ]
+  },
+  {
+   "titulo": "La voz y la Palabra",
+   "tiempo": "6:00–8:00",
+   "bloques": [
+    {
+     "t": "indicacion",
+     "texto": "Si llevas la bocina, muéstrala."
+    },
+    {
+     "t": "texto",
+     "texto": "Piensen en una bocina. La bocina no es la canción. La bocina le da voz a una canción que compuso alguien más. Y la mejor bocina no es la que se luce, sino la que deja oír bien la música."
+    },
+    {
+     "t": "texto",
+     "texto": "Así se veía Juan: como una voz. San Agustín lo explicaba a su gente con una imagen preciosa: Juan es la voz que pasa; Jesús es la Palabra que permanece."
+    },
+    {
+     "t": "texto",
+     "texto": "Y el Evangelio dice de él otra cosa: «Él no era la luz, sino testigo de la luz»."
+    },
+    {
+     "t": "texto",
+     "texto": "Un testigo es alguien que vio algo y lo cuenta. No inventa, no presume, no se pone en medio. Señala."
+    },
+    {
+     "t": "texto",
+     "texto": "Eso es lo que Dios les propone a ustedes: no ser la luz, sino ser testigos de la luz. Y créanme que hay muchos desiertos donde hace falta una voz. El compañero al que nadie le habla. El grupo donde todos se burlan de alguien. La casa donde ya nadie platica. El chat donde solo hay pleitos."
+    },
+    {
+     "t": "texto",
+     "texto": "Y también se puede ser voz en las redes: un comentario que defiende en lugar de atacar, una publicación que anima, un mensaje a alguien que la está pasando mal."
+    },
+    {
+     "t": "texto",
+     "texto": "La primera lectura dice para qué es esa voz: para anunciar la buena nueva a los pobres y para curar «a los de corazón quebrantado». Eso hace un testigo: lleva la luz a donde está oscuro."
+    }
+   ]
+  },
+  {
+   "titulo": "Uno al que ustedes no conocen",
+   "tiempo": "8:00–10:30",
+   "bloques": [
+    {
+     "t": "indicacion",
+     "texto": "Este es el centro de la homilía. Baja el ritmo y el volumen."
+    },
+    {
+     "t": "texto",
+     "texto": "Y entonces Juan dice la frase más fuerte del Evangelio de hoy: «En medio de ustedes hay uno, al que ustedes no conocen»."
+    },
+    {
+     "t": "texto",
+     "texto": "Y agrega que él no es digno ni de desatarle las correas de sus sandalias. En ese tiempo, desatarle las sandalias al patrón era el trabajo del último de los sirvientes. Juan, el famoso, el que todos buscaban, dice: ni para eso me siento digno. Y eso no es baja autoestima. Es saber exactamente quién eres tú y quién es Jesús."
+    },
+    {
+     "t": "texto",
+     "texto": "Piénsenlo. Los expertos de Jerusalén, los que se sabían toda la Biblia, estaban tan ocupados investigando a Juan que no se dieron cuenta de que Jesús ya estaba ahí, en medio de ellos."
+    },
+    {
+     "t": "texto",
+     "texto": "A nosotros nos puede pasar lo mismo. Podemos venir a Misa cada domingo, sabernos todas las respuestas, ir a todas las posadas… y no darnos cuenta de que Jesús está aquí. Que está en la Eucaristía. Que está en la comunidad. Que está en el pobre y en el que sufre."
+    },
+    {
+     "t": "texto",
+     "texto": "En estos días empiezan las posadas. Recordamos a José y a María tocando puertas, buscando dónde quedarse, y escuchando muchas veces que no había lugar. Aquí, en nuestra frontera, sabemos bien lo que es eso. Jesús sigue tocando puertas en el migrante que pasa por nuestras ciudades, en el que no tiene casa, en el compañero nuevo al que nadie integra."
+    },
+    {
+     "t": "texto",
+     "texto": "Y aquí está el secreto de este domingo. Se llama «Gaudete», que en latín quiere decir «alégrense». Pero la alegría de la que habla no es la de una fiesta que se acaba cuando se apagan las luces. Es la alegría de saber que Dios está con nosotros, aunque las cosas no vayan bien."
+    },
+    {
+     "t": "texto",
+     "texto": "Porque hay que decirlo: diciembre no es feliz para todos. Hay familias con un lugar vacío en la mesa, con problemas de dinero, con pleitos que no se arreglan. Quizá alguno de ustedes llega hoy cargando algo pesado. A ti también te dice Juan: en medio de ustedes hay uno. No estás solo."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Pausa."
+    },
+    {
+     "t": "texto",
+     "texto": "Así que esta es la frase que quiero que se lleven hoy:"
+    },
+    {
+     "t": "frase",
+     "texto": "No tengo que ser la luz: me basta con señalarla."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Repítela una segunda vez, más despacio."
+    },
+    {
+     "t": "texto",
+     "texto": "En un rato, antes de la Comunión, el sacerdote va a levantar la Hostia y va a decir: «Este es el Cordero de Dios». Son palabras de Juan el Bautista: así señaló a Jesús. Ese es el momento de reconocer al que está en medio de nosotros."
+    }
+   ]
+  },
+  {
+   "titulo": "Alegres, en oración y agradecidos",
+   "tiempo": "10:30–12:30",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "San Pablo, en la segunda lectura, nos da la receta de esta alegría en una sola línea: «Vivan siempre alegres, oren sin cesar, den gracias en toda ocasión»."
+    },
+    {
+     "t": "texto",
+     "texto": "Fíjense que no dice «den gracias cuando todo salga bien». Dice «en toda ocasión». La gratitud es como un músculo: si la entrenas, crece."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Y orar sin cesar? ¿Todo el día de rodillas? No. Es vivir platicando con Dios: un gracias al despertar, un ayúdame antes del examen, un perdón después de un pleito, un te encomiendo a mi abuela en el camión. Oraciones cortas, a lo largo del día. Así se mantiene encendida la alegría."
+    },
+    {
+     "t": "texto",
+     "texto": "Y la Virgen María, en el salmo de hoy, canta: «Mi espíritu se alegra en Dios, mi salvador». ¿Por qué estaba tan alegre? No porque su vida fuera fácil, sino porque Dios estaba con ella. Llevaba a Jesús en su vientre."
+    },
+    {
+     "t": "texto",
+     "texto": "Lo contrario de la gratitud es la queja. Y la queja es muy contagiosa. Basta un comentario negativo en el grupo, y en cinco minutos todos andan de malas. Pero la gratitud también se contagia. Una persona agradecida le cambia el ambiente a un salón entero."
+    },
+    {
+     "t": "texto",
+     "texto": "Por eso este domingo de la alegría no nos pide que finjamos estar felices. Nos invita a reconocer a Jesús, a hablar con Él y a dar gracias. De ahí sale una alegría que nadie nos puede quitar."
+    }
+   ]
+  },
+  {
+   "titulo": "Reto para esta semana",
+   "tiempo": "12:30–14:00",
+   "bloques": [
+    {
+     "t": "indicacion",
+     "texto": "Tono concreto, como quien deja una tarea."
+    },
+    {
+     "t": "texto",
+     "texto": "Entonces, ¿qué hacemos esta semana? Les propongo un reto con dos pasos:"
+    },
+    {
+     "t": "numerada",
+     "items": [
+      "<b>Da un testimonio sencillo en una posada o reunión:</b> ofrécete a bendecir la mesa, cuéntale a alguien por qué celebras la Navidad o invita a un amigo a Misa.",
+      "<b>Vive un día sin quejas,</b> ni en voz alta ni en redes. Cada vez que te salga una queja, cámbiala por un «gracias»."
+     ]
+    },
+    {
+     "t": "texto",
+     "texto": "No tienes que dar un discurso. Juan no hablaba de él mismo. Solo señalaba."
+    }
+   ]
+  },
+  {
+   "titulo": "Cierre y silencio",
+   "tiempo": "14:00–15:00",
+   "bloques": [
+    {
+     "t": "indicacion",
+     "texto": "Saca otra vez el celular."
+    },
+    {
+     "t": "texto",
+     "texto": "Al principio les pregunté qué pondrían en su bio. Les propongo una: «No soy la luz. Soy testigo». No tienen que publicarla. Basta con vivirla."
+    },
+    {
+     "t": "texto",
+     "texto": "Vamos a hacer un minuto de silencio. En ese silencio, díganle a Jesús que lo quieren reconocer en medio de ustedes, y pídanle la alegría que no se acaba."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Silencio de 30 a 45 segundos. No lo acortes."
+    },
+    {
+     "t": "texto",
+     "texto": "Señor Jesús, tú estás en medio de nosotros, aunque muchas veces no te reconozcamos. Gracias porque no tenemos que ser el centro para valer. Haznos testigos de tu luz en la escuela, en la casa y en las redes. Danos la alegría de María y un corazón agradecido. Amén."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Pasa al Credo."
+    }
+   ]
+  }
+ ]
+}
