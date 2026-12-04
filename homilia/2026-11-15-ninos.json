@@ -1,0 +1,416 @@
+{
+ "tipo": "ninos",
+ "titulo": "Guion de homilía con niños",
+ "celebracion": "XXXIII Domingo del Tiempo Ordinario · Ciclo A · Color verde · Jornada Mundial de los Pobres",
+ "lecturas": "Proverbios 31, 10-13. 19-20. 30-31 · Salmo 127 · 1 Tesalonicenses 5, 1-6 · Mateo 25, 14-30",
+ "fecha": "Domingo 15 de noviembre de 2026",
+ "destinatarios": "Niños menores de 12 años",
+ "duracion": "Unos 15 minutos, contando las respuestas de los niños y los gestos",
+ "idea_central": "Dios nos regaló muchos talentos porque confía en nosotros; no los escondemos por miedo, los compartimos y así crecen.",
+ "material": "Una caja de regalo envuelta con una tarjeta adentro que diga «TÚ»; una moneda; una maceta con tierra; un balón",
+ "consejo": "Invita a los niños a sentarse adelante, cerca del ambón. Baja a su altura cuando les hagas preguntas.",
+ "partes": [
+  {
+   "titulo": "Apertura con la caja de regalo",
+   "tiempo": "0:00–2:00",
+   "bloques": [
+    {
+     "t": "indicacion",
+     "texto": "Levanta la caja de regalo para que todos la vean."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Buenos días, niños! Miren lo que traje hoy. ¿Qué es esto?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Deja que respondan: «¡Un regalo!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Un regalo! Y díganme una cosa: cuando a ustedes les dan un regalo, ¿qué es lo primero que hacen?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Abrirlo!», «¡Jugar con él!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Claro! Lo abren y lo usan. ¿Alguien aquí ha recibido un juguete y lo ha dejado guardado en su caja, sin abrir, para siempre?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Serán pocos o nadie. Sonriendo:"
+    },
+    {
+     "t": "texto",
+     "texto": "¡No! ¡Eso sería rarísimo! Los regalos son para usarse."
+    },
+    {
+     "t": "texto",
+     "texto": "Pues fíjense: hoy Jesús nos cuenta una historia de regalos. Y en esa historia hay alguien que hizo algo muy raro con su regalo. Al final vamos a abrir esta caja para ver qué hay adentro. Pero primero, escuchen bien la historia."
+    }
+   ]
+  },
+  {
+   "titulo": "La historia de Jesús",
+   "tiempo": "2:00–3:30",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "Jesús contó esta historia poquito antes de morir en la cruz. Sus amigos estaban preocupados: «¿Y qué vamos a hacer cuando tú no estés?». Y Jesús les respondió con un cuento."
+    },
+    {
+     "t": "texto",
+     "texto": "Había una vez un señor muy rico que se iba a ir de viaje, muy lejos, por mucho tiempo. Antes de irse llamó a tres trabajadores y les dejó sus cosas para que se las cuidaran."
+    },
+    {
+     "t": "texto",
+     "texto": "Al primero le dio cinco talentos. Al segundo, dos. Y al tercero, uno."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Y saben qué era un talento? Era muchísimo dinero. Tanto, que un trabajador necesitaba trabajar unos veinte años para ganar un solo talento."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Abre mucho los ojos."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Veinte años! Eso es más tiempo del que ustedes llevan vivos. Así que hasta el que recibió «solo uno» recibió una fortuna."
+    },
+    {
+     "t": "texto",
+     "texto": "Y aquí va algo curioso: por esta historia, hoy decimos que una persona «tiene talento» cuando sabe hacer algo bien. Como cuando alguien dibuja bonito, canta bonito o juega muy bien futbol."
+    }
+   ]
+  },
+  {
+   "titulo": "Parte 1: los regalos de Dios",
+   "tiempo": "3:30–5:30",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "Ese señor rico de la historia se parece a alguien. ¿A quién creen?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Espera respuestas: «¡A Dios!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡A Dios! Dios también nos ha dado muchos regalos. Y fíjense: el señor les dejó sus cosas a sus trabajadores y se fue. No se quedó vigilándolos. Confió en ellos. Así hace Dios: <b>confía en ustedes</b>."
+    },
+    {
+     "t": "texto",
+     "texto": "Ahora vamos a descubrir qué regalos les ha dado Dios. Yo voy a decir algo, y si ustedes saben hacerlo, levantan la mano. ¿Listos?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Ve diciendo despacio, dejando tiempo para que levanten la mano y celebrando cada vez."
+    },
+    {
+     "t": "lista",
+     "items": [
+      "¿Quién sabe dibujar?",
+      "¿Quién corre muy rápido?",
+      "¿Quién sabe cantar?",
+      "¿Quién sabe hacer reír a los demás?",
+      "¿Quién sabe abrazar a alguien que está triste?",
+      "¿Quién ayuda en su casa?"
+     ]
+    },
+    {
+     "t": "texto",
+     "texto": "¡Miren cuántas manos! ¡Esos son talentos! Son regalos de Dios."
+    },
+    {
+     "t": "texto",
+     "texto": "Y otra cosa importante: en la historia, no todos recibieron lo mismo. Uno recibió cinco, otro dos, otro uno. Y nadie se enojó. Porque cada uno es diferente. A lo mejor tu amigo dibuja mejor que tú, pero tú sabes consolar mejor que él. No hay que compararnos. Hay que descubrir cuál es <b>nuestro</b> regalo."
+    }
+   ]
+  },
+  {
+   "titulo": "Parte 2: el que enterró su regalo",
+   "tiempo": "5:30–7:30",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "Sigamos con la historia. ¿Qué hicieron los trabajadores con su dinero?"
+    },
+    {
+     "t": "texto",
+     "texto": "El primero se puso a trabajar luego luego, ¡y lo dobló! Tenía cinco y juntó diez. El segundo también: tenía dos y juntó cuatro."
+    },
+    {
+     "t": "texto",
+     "texto": "Pero el tercero…"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Toma la moneda y la maceta. Habla más despacio, como quien cuenta un secreto."
+    },
+    {
+     "t": "texto",
+     "texto": "El tercero agarró su talento, hizo un hoyo en la tierra…"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Haz el hoyo con el dedo y mete la moneda."
+    },
+    {
+     "t": "texto",
+     "texto": "…lo metió ahí… y lo tapó."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Tapa la moneda con tierra."
+    },
+    {
+     "t": "texto",
+     "texto": "Y se fue a su casa como si nada."
+    },
+    {
+     "t": "texto",
+     "texto": "A ver, niños, una pregunta: si yo siembro una semillita en la tierra y la riego, ¿qué pasa?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Crece!», «¡Sale una planta!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Crece! ¿Y si entierro una moneda? ¿Crece un árbol de monedas?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Risas. Respuestas: «¡No!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡No! Se queda igualita, toda sucia de tierra. Eso pasa con los regalos de Dios cuando los escondemos: no crecen."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Y cómo escondemos nuestros talentos? Por ejemplo: cuando no queremos prestar nuestras cosas. Cuando no ayudamos en casa porque «no me toca». Cuando vemos a un niño solito en el recreo y no lo invitamos a jugar. O cuando en Misa no cantamos porque nos da pena."
+    }
+   ]
+  },
+  {
+   "titulo": "Parte 3: la fiesta del señor",
+   "tiempo": "7:30–9:30",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "Después de mucho, mucho tiempo, el señor regresó de su viaje. Y llamó a sus trabajadores."
+    },
+    {
+     "t": "texto",
+     "texto": "Llegó el primero, todo contento: «Señor, me diste cinco, ¡y aquí tienes diez!». ¿Y qué creen que le dijo el señor? «Muy bien, trabajador bueno y fiel. <b>¡Ven a mi fiesta! Entra en mi alegría.</b>»"
+    },
+    {
+     "t": "texto",
+     "texto": "Luego llegó el segundo: «Señor, me diste dos, ¡y aquí tienes cuatro!». Y el señor le dijo… ¡exactamente lo mismo! «Muy bien, ¡ven a mi fiesta!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Se dieron cuenta? Al que tenía menos lo felicitó igualito que al que tenía más. A Dios no le importa quién hace más cosas, sino que cada uno haga crecer lo suyo. Un niño chiquito que ayuda a poner la mesa le da a Dios la misma alegría que un adulto que hace algo muy grande."
+    },
+    {
+     "t": "texto",
+     "texto": "Y fíjense en el premio: el señor no les dio más dinero. ¡Los invitó a su fiesta! Lo más bonito es estar con él. Eso es el cielo: una fiesta de alegría con Dios para siempre."
+    },
+    {
+     "t": "texto",
+     "texto": "La primera lectura de hoy nos habló de una mujer así, que trabaja con sus manos y que «abre sus manos al pobre», o sea, que comparte con quien no tiene."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Baja a la altura de los niños."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Conocen a alguien así? ¿Una mamá, una abuelita, una catequista que siempre está ayudando a los demás?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Deja que uno o dos niños digan un nombre. ¡Muy bien! Esas personas usan sus talentos como Dios quiere."
+    }
+   ]
+  },
+  {
+   "titulo": "Parte 4: el miedo",
+   "tiempo": "9:30–12:00",
+   "bloques": [
+    {
+     "t": "indicacion",
+     "texto": "Este es el centro. Habla más despacio y con voz suave."
+    },
+    {
+     "t": "texto",
+     "texto": "Y por último llegó el tercero, el que había enterrado su talento. Llegó con la moneda toda llena de tierra."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Saca la moneda de la maceta y muéstrala sucia."
+    },
+    {
+     "t": "texto",
+     "texto": "Y le dijo al señor: «Señor, <b>tuve miedo</b>. Pensé que tú eras muy enojón, y por eso escondí tu dinero. Aquí está tu moneda»."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Por qué la escondió?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Espera: «¡Por miedo!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Por miedo! Pensaba que su señor era malo y gruñón. Pero no lo conocía bien. ¡Si le había dejado una fortuna! Era alguien que confiaba en él."
+    },
+    {
+     "t": "texto",
+     "texto": "A veces a nosotros también nos da miedo. Miedo a equivocarnos. Miedo a que se rían de nosotros. Miedo a que no nos salga perfecto. ¿A alguien le ha pasado que no levantó la mano en clase porque le dio miedo equivocarse?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Levanta tú también la mano, sonriendo."
+    },
+    {
+     "t": "texto",
+     "texto": "¡A mí también me ha pasado!"
+    },
+    {
+     "t": "texto",
+     "texto": "Pero hoy Jesús nos dice algo muy bonito: <b>Dios no es un maestro enojón que está esperando a que te equivoques.</b> Dios es un Papá que te quiere muchísimo y que se pone feliz cuando lo intentas, aunque no te salga perfecto."
+    },
+    {
+     "t": "texto",
+     "texto": "Así que vamos a decirlo todos juntos, ¿sí? Repitan conmigo:"
+    },
+    {
+     "t": "frase",
+     "texto": "¡Es mejor intentarlo que esconderlo!"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Que lo repitan dos veces, la segunda más fuerte."
+    },
+    {
+     "t": "texto",
+     "texto": "San Pablo nos dijo hoy en la segunda lectura que somos <b>hijos de la luz</b>. Y los hijos de la luz no se esconden en un hoyo oscuro. ¡Viven en la luz, contentos y sin miedo!"
+    }
+   ]
+  },
+  {
+   "titulo": "Parte 5: el balón y la propuesta",
+   "tiempo": "12:00–14:00",
+   "bloques": [
+    {
+     "t": "texto",
+     "texto": "Al final de la historia, el señor le quitó el talento al tercero y se lo dio al que tenía diez. Y dijo una frase un poco difícil: «Al que tiene se le dará más, y al que no tiene, se le quitará hasta lo que tiene»."
+    },
+    {
+     "t": "texto",
+     "texto": "Suena raro, ¿verdad? Pero miren, se los explico con esto."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Toma el balón."
+    },
+    {
+     "t": "texto",
+     "texto": "Imagínense que yo tengo este balón y lo comparto en el recreo. ¿Qué pasa?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Respuestas: «¡Juegas con muchos amigos!»."
+    },
+    {
+     "t": "texto",
+     "texto": "¡Juego con un montón de amigos! Pero si no lo presto y me lo quedo solo para mí… ¿qué pasa?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Abraza el balón y pon cara triste."
+    },
+    {
+     "t": "texto",
+     "texto": "Me quedo con mi balón… pero solito, sin nadie con quién jugar. ¡Qué aburrido! Eso quiere decir Jesús: <b>lo que compartes, crece; lo que escondes, se pierde.</b> El que esconde su regalo se queda solito, afuera de la fiesta. Y Dios no quiere que nadie se quede afuera. Por eso nos cuenta esta historia, para avisarnos a tiempo."
+    },
+    {
+     "t": "texto",
+     "texto": "Hoy, además, es un día especial: la Jornada de los Pobres. Es un día para acordarnos de los que tienen menos. Y una de las mejores formas de usar nuestros talentos es ayudarlos a ellos."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Tono de tarea."
+    },
+    {
+     "t": "texto",
+     "texto": "Así que esta semana les dejo una misión:"
+    },
+    {
+     "t": "numerada",
+     "items": [
+      "<b>Descubre tu talento.</b> Pregúntale a tu mamá o a tu papá: «¿Cuál es mi talento?». ¡Seguro te dicen cosas muy bonitas!",
+      "<b>Úsalo para ayudar a alguien, aunque sea una vez.</b> Haz un dibujo para un enfermo, ayuda a un compañero con la tarea, comparte tu lonche o canta fuerte en Misa el próximo domingo."
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Cierre con gesto y oración",
+   "tiempo": "14:00–15:00",
+   "bloques": [
+    {
+     "t": "indicacion",
+     "texto": "Toma otra vez la caja de regalo."
+    },
+    {
+     "t": "texto",
+     "texto": "¿Se acuerdan de la caja? Les prometí que al final la íbamos a abrir. ¿Quieren saber qué hay adentro?"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Espera el «¡Sí!». Abre la caja despacio y saca la tarjeta que dice «TÚ». Muéstrala a todos."
+    },
+    {
+     "t": "texto",
+     "texto": "Adentro dice: <b>«TÚ»</b>. ¿Saben por qué? Porque el regalo más grande que Dios le ha dado al mundo eres tú. Y todo lo que sabes hacer es un regalo de Dios para compartirlo con los demás."
+    },
+    {
+     "t": "texto",
+     "texto": "Ahora vamos a hacer un gesto todos juntos. Pongan sus manos así, abiertas hacia adelante, como cuando le das un regalo a alguien."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Haz tú el gesto: manos abiertas, palmas hacia arriba, extendidas al frente."
+    },
+    {
+     "t": "texto",
+     "texto": "Y repitan conmigo:"
+    },
+    {
+     "t": "frase",
+     "texto": "¡Gracias, Dios, por mis talentos! ¡Hoy los voy a compartir!"
+    },
+    {
+     "t": "indicacion",
+     "texto": "Que lo repitan una segunda vez, más fuerte."
+    },
+    {
+     "t": "texto",
+     "texto": "Oremos. Jesús, gracias por todos los regalos que nos diste. Quítanos el miedo para no esconderlos. Ayúdanos a usarlos para ayudar a los demás, sobre todo a los que tienen menos. Y un día invítanos a tu fiesta en el cielo. Amén."
+    },
+    {
+     "t": "indicacion",
+     "texto": "Pide a los niños que regresen con sus papás y pasa al Credo."
+    }
+   ]
+  }
+ ]
+}
